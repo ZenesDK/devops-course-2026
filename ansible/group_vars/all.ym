@@ -1,0 +1,6 @@
+---
+app_image: "ghcr.io/zenesdk/devops-ci-app"
+app_tag: "a434f4f1ee2b240d190b100aa95a67a8bb77dc75"
+app_container_name: "devops-ci-app"
+app_host_port: 5000
+app_internal_port: 5000
